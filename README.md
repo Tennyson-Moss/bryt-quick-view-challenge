@@ -1,4 +1,4 @@
-# Bryt Designs Challenge – Quick View Modal
+# Bryt Designs Challenge  Quick View Modal
 
 ## What I built
 
@@ -21,8 +21,7 @@ I used an API route to fetch product data so the Shopify token stays server-side
 ---
 
 ## Run locally
-
-```bash
+bash
 pnpm install
 pnpm dev
-```
+
